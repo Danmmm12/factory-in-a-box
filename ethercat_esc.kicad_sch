@@ -4315,407 +4315,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "agua:C_array"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "C_array"
-				(at 10.668 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "C_array_0_1"
-				(polyline
-					(pts
-						(xy -4.826 0.508) (xy -2.794 0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -4.826 -0.508) (xy -2.794 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 2.54) (xy -3.81 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 -2.54) (xy -3.81 -0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.286 -0.508) (xy -0.254 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 2.794) (xy -1.27 0.508) (xy -2.286 0.508) (xy -0.254 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -2.54) (xy -1.27 -0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.254 0.508) (xy -2.286 0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 0.508) (xy 2.286 0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 -0.508) (xy 2.286 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 2.54) (xy 1.27 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -2.54) (xy 1.27 -0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.794 0.508) (xy 4.826 0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.794 -0.508) (xy 4.826 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 2.54) (xy 3.81 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 -2.54) (xy 3.81 -0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_array_1_1"
-				(rectangle
-					(start -5.334 3.175)
-					(end 5.334 -3.175)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type color)
-						(color 255 255 194 1)
-					)
-				)
-				(pin passive line
-					(at -3.81 5.08 270)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 -5.08 90)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -1.27 5.08 270)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -1.27 -5.08 90)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 1.27 5.08 270)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 1.27 -5.08 90)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 5.08 270)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 -5.08 90)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "liebler_CONN:HR911105A_small"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -8045,16 +7644,6 @@
 		)
 		(uuid "baaba776-d3c1-46e6-999b-87ea0e1c8a3e")
 	)
-	(text "Interrupciones\n"
-		(exclude_from_sim no)
-		(at 61.214 75.946 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "c16c8375-8f73-4cd6-a311-eaf852a399fd")
-	)
 	(text "EEPROM\n"
 		(exclude_from_sim no)
 		(at 126.746 160.02 0)
@@ -8076,12 +7665,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "05d8ed06-11df-4464-8a16-89f0d27bb91c")
-	)
-	(junction
-		(at 204.47 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0b7e5792-7310-48f1-8bfb-b6b4e79efe21")
 	)
 	(junction
 		(at 198.12 149.86)
@@ -8136,12 +7719,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "254cb5af-ff82-486a-9a87-b262ab8fc896")
-	)
-	(junction
-		(at 199.39 110.49)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "25c3217e-1c87-462b-83d5-f59407b625a1")
 	)
 	(junction
 		(at 45.72 50.8)
@@ -8246,6 +7823,12 @@
 		(uuid "53d71a26-bc32-4027-be10-74f8f6b23590")
 	)
 	(junction
+		(at 205.74 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "55af1879-5d87-4410-aaca-3a27ef81899f")
+	)
+	(junction
 		(at 201.93 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8256,6 +7839,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "599563fa-d10c-4b20-952b-c8876fcda7a2")
+	)
+	(junction
+		(at 213.36 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5a5903a8-7714-4f75-8e5c-8c703891b24d")
 	)
 	(junction
 		(at 209.55 34.29)
@@ -8286,6 +7875,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6e9ccb36-3d62-46d2-9bc1-b3c907bb7806")
+	)
+	(junction
+		(at 195.58 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7422c82d-5ff5-438d-bd1e-631d53c99ee2")
 	)
 	(junction
 		(at 273.05 143.51)
@@ -8348,12 +7943,6 @@
 		(uuid "889151f1-679a-43be-91c3-82d2b2797778")
 	)
 	(junction
-		(at 209.55 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8977d0e9-df7b-4907-a06e-88ef843aa205")
-	)
-	(junction
 		(at 81.28 20.32)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8378,12 +7967,6 @@
 		(uuid "8d435a7e-46d6-4e8e-9006-5dc8b29d3665")
 	)
 	(junction
-		(at 207.01 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8e184a95-8476-45b4-80d6-f0d6cdb0ee8f")
-	)
-	(junction
 		(at 161.29 13.97)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8394,6 +7977,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8fca4c26-2fad-4804-897b-2609e4ffddd3")
+	)
+	(junction
+		(at 208.28 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "950a9150-cd71-4518-8ca4-aad455e23881")
 	)
 	(junction
 		(at 82.55 184.15)
@@ -8408,10 +7997,22 @@
 		(uuid "9e71fed3-92ba-4620-9736-4e732c32d62f")
 	)
 	(junction
+		(at 218.44 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9edf05a2-1233-47a7-8813-c6cf113ef7e5")
+	)
+	(junction
 		(at 204.47 24.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a1f84eda-3b61-432a-ac57-91dd4288d9ca")
+	)
+	(junction
+		(at 200.66 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ab165a81-db6d-4478-94a6-fbffd79139b9")
 	)
 	(junction
 		(at 138.43 184.15)
@@ -8444,10 +8045,10 @@
 		(uuid "ca7af76c-a1e5-4795-a70b-9d935c41bb00")
 	)
 	(junction
-		(at 201.93 110.49)
+		(at 210.82 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "d07e0ed7-dec6-4174-a6b8-80f8b01aafdc")
+		(uuid "ceae1a51-58ef-4bc1-ba44-2010ac5c45cb")
 	)
 	(junction
 		(at 161.29 21.59)
@@ -8456,16 +8057,16 @@
 		(uuid "d8b56f6a-b441-4354-ac57-8f8e72238fb1")
 	)
 	(junction
+		(at 203.2 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df7d9caf-0696-4bc1-9087-7ad1efda6c6e")
+	)
+	(junction
 		(at 210.82 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dfde2c50-964a-46e8-acfb-8803398ea293")
-	)
-	(junction
-		(at 196.85 110.49)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e144b851-6611-4d89-a5eb-ff7acb0759c8")
 	)
 	(junction
 		(at 161.29 34.29)
@@ -8529,6 +8130,16 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 107.95) (xy 195.58 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07aeeb10-6af7-4f09-8ba5-2b6bec12bb1f")
+	)
+	(wire
+		(pts
 			(xy 201.93 83.82) (xy 201.93 86.36)
 		)
 		(stroke
@@ -8536,6 +8147,16 @@
 			(type default)
 		)
 		(uuid "081fca53-eee7-4f4c-a829-4653c8762b91")
+	)
+	(wire
+		(pts
+			(xy 198.12 46.99) (xy 201.93 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08ab97e9-f906-4c41-9a53-75aaef443027")
 	)
 	(wire
 		(pts
@@ -8579,7 +8200,17 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 41.91) (xy 204.47 48.26)
+			(xy 198.12 58.42) (xy 203.2 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fea9389-725b-45a3-a0a2-c38662396f9e")
+	)
+	(wire
+		(pts
+			(xy 203.2 41.91) (xy 203.2 48.26)
 		)
 		(stroke
 			(width 0)
@@ -8619,6 +8250,16 @@
 	)
 	(wire
 		(pts
+			(xy 209.55 48.26) (xy 213.36 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15c743bc-3ce3-4743-9e8e-86f414b57cd9")
+	)
+	(wire
+		(pts
 			(xy 171.45 13.97) (xy 176.53 13.97)
 		)
 		(stroke
@@ -8629,7 +8270,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 46.99) (xy 201.93 48.26)
+			(xy 198.12 46.99) (xy 198.12 48.26)
 		)
 		(stroke
 			(width 0)
@@ -8749,6 +8390,26 @@
 	)
 	(wire
 		(pts
+			(xy 198.12 58.42) (xy 198.12 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "238df07f-5417-4928-b464-8d80de9874f8")
+	)
+	(wire
+		(pts
+			(xy 190.5 110.49) (xy 190.5 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "263b9522-8fdc-4a93-897c-bc13b922d6cb")
+	)
+	(wire
+		(pts
 			(xy 209.55 24.13) (xy 218.44 24.13)
 		)
 		(stroke
@@ -8799,6 +8460,16 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 58.42) (xy 218.44 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29dc9741-7222-4a66-b61f-6b02eba25141")
+	)
+	(wire
+		(pts
 			(xy 46.99 180.34) (xy 46.99 181.61)
 		)
 		(stroke
@@ -8826,16 +8497,6 @@
 			(type default)
 		)
 		(uuid "2cf815b5-1211-4bc5-a863-25322dbf5f8e")
-	)
-	(wire
-		(pts
-			(xy 201.93 110.49) (xy 199.39 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d53858d-49bc-489a-abc3-e87328cb0cb8")
 	)
 	(wire
 		(pts
@@ -8949,6 +8610,16 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 110.49) (xy 200.66 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3571f94a-2df2-4bbd-9854-0249fa482d7c")
+	)
+	(wire
+		(pts
 			(xy 45.72 58.42) (xy 45.72 63.5)
 		)
 		(stroke
@@ -8976,6 +8647,36 @@
 			(type default)
 		)
 		(uuid "387bfecf-ac13-4ed2-8570-c5a43fc5b380")
+	)
+	(wire
+		(pts
+			(xy 200.66 110.49) (xy 205.74 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39db97a4-fbd1-4cff-b268-db874a18f485")
+	)
+	(wire
+		(pts
+			(xy 208.28 58.42) (xy 213.36 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3add5387-8d56-43ea-a32f-f76c1a249759")
+	)
+	(wire
+		(pts
+			(xy 190.5 110.49) (xy 195.58 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bad8463-d421-4062-8c36-90e66583d0a5")
 	)
 	(wire
 		(pts
@@ -9036,6 +8737,16 @@
 			(type default)
 		)
 		(uuid "455d760e-4a3a-4ff4-bf8a-96f3cad4ebd2")
+	)
+	(wire
+		(pts
+			(xy 203.2 58.42) (xy 208.28 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45e76673-64b5-433b-8ceb-b58648246630")
 	)
 	(wire
 		(pts
@@ -9209,16 +8920,6 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 110.49) (xy 194.31 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "61c4bf67-3f7b-4eb7-a22e-2468b949a320")
-	)
-	(wire
-		(pts
 			(xy 196.85 76.2) (xy 199.39 76.2)
 		)
 		(stroke
@@ -9239,6 +8940,16 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 100.33) (xy 205.74 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63247694-9cfb-4737-90d7-c24f63c60c63")
+	)
+	(wire
+		(pts
 			(xy 166.37 21.59) (xy 171.45 21.59)
 		)
 		(stroke
@@ -9246,6 +8957,26 @@
 			(type default)
 		)
 		(uuid "65424c02-06b3-4b74-adb0-85700fbfa8ae")
+	)
+	(wire
+		(pts
+			(xy 207.01 48.26) (xy 208.28 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a5f6850-a26a-407f-9297-7da27595767c")
+	)
+	(wire
+		(pts
+			(xy 199.39 100.33) (xy 200.66 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b04a997-fc44-48f9-8d7a-eb6c2dc82a20")
 	)
 	(wire
 		(pts
@@ -9266,6 +8997,16 @@
 			(type default)
 		)
 		(uuid "6d1c61ba-a9ee-45c9-bb92-25cf928b027f")
+	)
+	(wire
+		(pts
+			(xy 218.44 58.42) (xy 220.98 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e8aaabf-87c7-4dbb-98eb-953df6fbd725")
 	)
 	(wire
 		(pts
@@ -9359,6 +9100,16 @@
 	)
 	(wire
 		(pts
+			(xy 205.74 107.95) (xy 205.74 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80819d76-364b-4923-aa4b-fda013537588")
+	)
+	(wire
+		(pts
 			(xy 173.99 26.67) (xy 180.34 26.67)
 		)
 		(stroke
@@ -9379,16 +9130,6 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 58.42) (xy 207.01 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "844f1bea-035a-4b9c-ad19-a42677ba4756")
-	)
-	(wire
-		(pts
 			(xy 201.93 24.13) (xy 204.47 24.13)
 		)
 		(stroke
@@ -9396,6 +9137,26 @@
 			(type default)
 		)
 		(uuid "84966b07-179d-4474-adae-8431cb768308")
+	)
+	(wire
+		(pts
+			(xy 213.36 55.88) (xy 213.36 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86abbce8-6b8f-4575-b993-c797f0388bb4")
+	)
+	(wire
+		(pts
+			(xy 210.82 107.95) (xy 210.82 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87dfee11-5be8-4cc2-bd45-fca7e84fd2fc")
 	)
 	(wire
 		(pts
@@ -9489,6 +9250,16 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 55.88) (xy 218.44 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "940d99be-1a0e-49b8-acd0-6e09df469e41")
+	)
+	(wire
+		(pts
 			(xy 161.29 48.26) (xy 166.37 48.26)
 		)
 		(stroke
@@ -9519,13 +9290,13 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 110.49) (xy 201.93 110.49)
+			(xy 205.74 110.49) (xy 210.82 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "986ac579-4215-4175-8ee5-868ff5708407")
+		(uuid "99945add-1446-4899-94d0-2f90c077ee67")
 	)
 	(wire
 		(pts
@@ -9566,6 +9337,16 @@
 			(type default)
 		)
 		(uuid "9f19d32b-8ba1-43be-8952-f2ea650478c6")
+	)
+	(wire
+		(pts
+			(xy 200.66 107.95) (xy 200.66 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a122feb5-6a4f-4d38-b962-304b54249b22")
 	)
 	(wire
 		(pts
@@ -9619,6 +9400,16 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 110.49) (xy 214.63 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b01185c4-2c30-43c9-975c-24e9487b0751")
+	)
+	(wire
+		(pts
 			(xy 81.28 15.24) (xy 81.28 20.32)
 		)
 		(stroke
@@ -9656,6 +9447,16 @@
 			(type default)
 		)
 		(uuid "b9501b3b-8a65-41b9-b1db-897a5a97f974")
+	)
+	(wire
+		(pts
+			(xy 203.2 55.88) (xy 203.2 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b99b13f9-1260-48a6-87ef-9d221137bdf6")
 	)
 	(wire
 		(pts
@@ -9729,6 +9530,16 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 41.91) (xy 204.47 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2988407-b3e1-4eef-9dbc-947a4821ec21")
+	)
+	(wire
+		(pts
 			(xy 107.95 20.32) (xy 107.95 33.02)
 		)
 		(stroke
@@ -9739,16 +9550,6 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 58.42) (xy 201.93 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c3c7512a-6672-45dc-823e-bf5bc6691ea9")
-	)
-	(wire
-		(pts
 			(xy 224.79 41.91) (xy 204.47 41.91)
 		)
 		(stroke
@@ -9756,6 +9557,16 @@
 			(type default)
 		)
 		(uuid "c6dc3530-0dc1-48b7-94f0-9b1a720775b3")
+	)
+	(wire
+		(pts
+			(xy 190.5 100.33) (xy 194.31 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c740357f-f07d-418c-bcbb-721366537adf")
 	)
 	(wire
 		(pts
@@ -9789,16 +9600,6 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 58.42) (xy 209.55 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc5e7f60-9075-4927-b741-32e8d98f6c49")
-	)
-	(wire
-		(pts
 			(xy 109.22 184.15) (xy 138.43 184.15)
 		)
 		(stroke
@@ -9819,16 +9620,6 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 58.42) (xy 204.47 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d1958933-efe9-4f28-87a5-59089b4645ec")
-	)
-	(wire
-		(pts
 			(xy 82.55 181.61) (xy 82.55 184.15)
 		)
 		(stroke
@@ -9836,6 +9627,16 @@
 			(type default)
 		)
 		(uuid "d49e457b-e238-4155-8f88-7e497296b157")
+	)
+	(wire
+		(pts
+			(xy 195.58 100.33) (xy 196.85 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8141c3d-0b9a-4f86-8a56-7ceda48f8357")
 	)
 	(wire
 		(pts
@@ -9979,6 +9780,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 55.88) (xy 208.28 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eda1ad08-6d01-47b7-8e76-f7f12ec05824")
+	)
+	(wire
+		(pts
 			(xy 224.79 46.99) (xy 201.93 46.99)
 		)
 		(stroke
@@ -9986,16 +9797,6 @@
 			(type default)
 		)
 		(uuid "ee6d59a5-078c-451e-a9b6-94c239f46a7b")
-	)
-	(wire
-		(pts
-			(xy 199.39 110.49) (xy 196.85 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eff55340-2659-4952-8595-35e3b1e7e2dc")
 	)
 	(wire
 		(pts
@@ -11645,7 +11446,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 162.2552 21.59 0)
 			(effects
 				(font
@@ -11720,7 +11521,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 174.9552 34.29 0)
 			(effects
 				(font
@@ -11789,7 +11590,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 167.3352 48.26 0)
 			(effects
 				(font
@@ -12006,7 +11807,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 172.4152 21.59 0)
 			(effects
 				(font
@@ -12049,165 +11850,6 @@
 			(project "ethercad"
 				(path "/f3847bc1-0251-41f2-94ae-9a4463c4e99a"
 					(reference "C?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 210.82 107.95 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "27694d3e-2a3a-4444-a6fe-6f8e74ce609b")
-		(property "Reference" "#PWR0180"
-			(at 210.82 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 210.82 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 210.82 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 210.82 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 210.82 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "33e66669-149f-4385-a778-f684320993bc")
-		)
-		(instances
-			(project "pcb_control_unit_ethernet"
-				(path "/9c57264a-0988-4c94-95c0-340e4ca73bd5/f2fdf4e4-4878-452d-8edd-af4cbe9f58a2"
-					(reference "#PWR0180")
-					(unit 1)
-				)
-			)
-			(project "ethercad"
-				(path "/f3847bc1-0251-41f2-94ae-9a4463c4e99a"
-					(reference "#PWR?")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "agua:C_array")
-		(at 198.12 105.41 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "289dc070-6502-4447-9ba7-1740c77e7223")
-		(property "Reference" "C_array2"
-			(at 184.404 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10p"
-			(at 188.976 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "ayluna:W2A4"
-			(at 198.12 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C1870407.pdf?spm=wm.fly.bg.0.pdf___wm.sy.dhl.mly.12-0-3&lcsc_vid=QlVZVV1XQlMIVlEDQVBdAQYHFgIMXl1WT1AKUFUHEVYxVlNRQ1NZVV1UQVlWVjsOAxUeFF5JWBYZEEoEHg8JSQcJGk4%3D"
-			(at 198.12 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 198.12 105.41 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "3bd8210b-0329-49f9-b8b9-9843209d34d8")
-		)
-		(pin "5"
-			(uuid "74d6f0de-9638-4d0b-a657-49708b64f7bf")
-		)
-		(pin "3"
-			(uuid "684ca9f6-fa4a-41ee-920f-52c9ad4cd612")
-		)
-		(pin "6"
-			(uuid "30cecfaa-8666-4033-a62f-5f7c138b477b")
-		)
-		(pin "4"
-			(uuid "1276fbba-9417-4910-862f-154a8f8766af")
-		)
-		(pin "7"
-			(uuid "e5c07cce-d804-4c0a-9fb7-a852435d12d4")
-		)
-		(pin "8"
-			(uuid "91a9594b-2f0d-4c43-85a0-eece9bfa204f")
-		)
-		(pin "1"
-			(uuid "e9e467c0-2d6f-4734-b75b-6224f8caea13")
-		)
-		(instances
-			(project "pcb_control_unit_ethernet"
-				(path "/9c57264a-0988-4c94-95c0-340e4ca73bd5/f2fdf4e4-4878-452d-8edd-af4cbe9f58a2"
-					(reference "C_array2")
 					(unit 1)
 				)
 			)
@@ -12431,6 +12073,75 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 208.28 52.07 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "32c1fe5a-0667-49ae-9b7e-a7af6c1800a9")
+		(property "Reference" "C92"
+			(at 208.534 49.784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10p"
+			(at 209.042 54.356 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 209.2452 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 208.28 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 208.28 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a2fd379c-5c7f-410f-84ef-db9a2710b94a")
+		)
+		(pin "2"
+			(uuid "53f27db6-e5ba-47ff-852c-7faadee21442")
+		)
+		(instances
+			(project ""
+				(path "/9c57264a-0988-4c94-95c0-340e4ca73bd5/f2fdf4e4-4878-452d-8edd-af4cbe9f58a2"
+					(reference "C92")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 171.45 44.45 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12456,7 +12167,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 172.4152 48.26 0)
 			(effects
 				(font
@@ -12725,7 +12436,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 45.72 64.4652 0)
 			(effects
 				(font
@@ -14423,7 +14134,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 47.9552 189.23 0)
 			(effects
 				(font
@@ -14948,6 +14659,75 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 203.2 52.07 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "81262b20-c71b-49e0-86d8-528aeb827e53")
+		(property "Reference" "C91"
+			(at 203.454 50.038 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10p"
+			(at 203.708 54.356 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 204.1652 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 203.2 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 203.2 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a2fd379c-5c7f-410f-84ef-db9a2710b94a")
+		)
+		(pin "2"
+			(uuid "53f27db6-e5ba-47ff-852c-7faadee21442")
+		)
+		(instances
+			(project ""
+				(path "/9c57264a-0988-4c94-95c0-340e4ca73bd5/f2fdf4e4-4878-452d-8edd-af4cbe9f58a2"
+					(reference "C91")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 232.41 153.67 90)
 		(unit 1)
@@ -15088,6 +14868,144 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 200.66 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "858a1eca-d3ef-456e-a6c3-b8d78013e31c")
+		(property "Reference" "C96"
+			(at 200.914 101.854 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10p"
+			(at 201.422 106.426 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 201.6252 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 200.66 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 200.66 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0f78ee2b-3414-4b34-b6dc-fc40ca55ded7")
+		)
+		(pin "2"
+			(uuid "0e102c94-8f26-4a08-95b7-ffa928fb78e6")
+		)
+		(instances
+			(project "pcb_control_unit_ethernet"
+				(path "/9c57264a-0988-4c94-95c0-340e4ca73bd5/f2fdf4e4-4878-452d-8edd-af4cbe9f58a2"
+					(reference "C96")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 205.74 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8981f8fd-eae4-4170-a0aa-44fd61c797e5")
+		(property "Reference" "C97"
+			(at 206.248 101.854 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10p"
+			(at 206.756 106.426 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 206.7052 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 205.74 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 205.74 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d63f6477-32ef-4329-93ca-06112c64bbe8")
+		)
+		(pin "2"
+			(uuid "c458f886-0931-406a-ba0f-22972e0a29fb")
+		)
+		(instances
+			(project "pcb_control_unit_ethernet"
+				(path "/9c57264a-0988-4c94-95c0-340e4ca73bd5/f2fdf4e4-4878-452d-8edd-af4cbe9f58a2"
+					(reference "C97")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 114.3 33.02 90)
 		(unit 1)
@@ -15181,7 +15099,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 47.9552 171.45 0)
 			(effects
 				(font
@@ -15316,7 +15234,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 45.72 54.3052 0)
 			(effects
 				(font
@@ -15465,7 +15383,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 42.8752 29.21 0)
 			(effects
 				(font
@@ -15508,6 +15426,75 @@
 			(project "ethercad"
 				(path "/f3847bc1-0251-41f2-94ae-9a4463c4e99a"
 					(reference "C?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 195.58 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "96101990-5c2f-4ba1-8e29-82a750e12354")
+		(property "Reference" "C95"
+			(at 195.834 102.108 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10p"
+			(at 196.088 106.426 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 196.5452 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 195.58 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 195.58 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6bff6cb8-ed52-460e-818d-3ae5dccc05b2")
+		)
+		(pin "2"
+			(uuid "61fc76d3-38da-4c93-9693-d91901244fbe")
+		)
+		(instances
+			(project "pcb_control_unit_ethernet"
+				(path "/9c57264a-0988-4c94-95c0-340e4ca73bd5/f2fdf4e4-4878-452d-8edd-af4cbe9f58a2"
+					(reference "C95")
 					(unit 1)
 				)
 			)
@@ -16000,7 +15987,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 162.2552 34.29 0)
 			(effects
 				(font
@@ -16184,71 +16171,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 218.44 55.88 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "bfe4428d-c6de-4b25-8cbf-8718939cf0cc")
-		(property "Reference" "#PWR0164"
-			(at 218.44 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 218.44 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 218.44 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 218.44 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "0c7969d6-339c-45d7-8fa1-21337562b0f4")
-		)
-		(instances
-			(project ""
-				(path "/9c57264a-0988-4c94-95c0-340e4ca73bd5/f2fdf4e4-4878-452d-8edd-af4cbe9f58a2"
-					(reference "#PWR0164")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 176.53 17.78 0)
 		(unit 1)
@@ -16275,7 +16197,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 177.4952 21.59 0)
 			(effects
 				(font
@@ -16755,7 +16677,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 128.27 171.7548 0)
 			(effects
 				(font
@@ -16936,7 +16858,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 210.82 58.42 90)
+		(at 220.98 58.42 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16944,7 +16866,7 @@
 		(dnp no)
 		(uuid "ce6ebe34-c59e-4fbc-a2c6-6929fa4c9a3d")
 		(property "Reference" "#PWR0197"
-			(at 217.17 58.42 0)
+			(at 227.33 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16953,7 +16875,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 210.566 60.198 90)
+			(at 220.726 60.198 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16962,7 +16884,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 210.82 58.42 0)
+			(at 220.98 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16971,7 +16893,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 210.82 58.42 0)
+			(at 220.98 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16980,7 +16902,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 210.82 58.42 0)
+			(at 220.98 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17099,7 +17021,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 187.6552 21.59 0)
 			(effects
 				(font
@@ -17142,6 +17064,75 @@
 			(project "ethercad"
 				(path "/f3847bc1-0251-41f2-94ae-9a4463c4e99a"
 					(reference "C?")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 213.36 52.07 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d77bc054-46f4-4833-8399-7c601276d3f1")
+		(property "Reference" "C93"
+			(at 213.868 49.784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10p"
+			(at 214.376 54.356 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 214.3252 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 213.36 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 213.36 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a2fd379c-5c7f-410f-84ef-db9a2710b94a")
+		)
+		(pin "2"
+			(uuid "53f27db6-e5ba-47ff-852c-7faadee21442")
+		)
+		(instances
+			(project ""
+				(path "/9c57264a-0988-4c94-95c0-340e4ca73bd5/f2fdf4e4-4878-452d-8edd-af4cbe9f58a2"
+					(reference "C93")
 					(unit 1)
 				)
 			)
@@ -17355,93 +17346,6 @@
 		)
 	)
 	(symbol
-		(lib_id "agua:C_array")
-		(at 205.74 53.34 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "eadeb933-bd01-44b1-a4c6-f2b763e93cea")
-		(property "Reference" "C_array1"
-			(at 192.024 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10p"
-			(at 196.596 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "ayluna:W2A4"
-			(at 205.74 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C1870407.pdf?spm=wm.fly.bg.0.pdf___wm.sy.dhl.mly.12-0-3&lcsc_vid=QlVZVV1XQlMIVlEDQVBdAQYHFgIMXl1WT1AKUFUHEVYxVlNRQ1NZVV1UQVlWVjsOAxUeFF5JWBYZEEoEHg8JSQcJGk4%3D"
-			(at 205.74 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 205.74 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "45dec47b-1b96-47ce-b63f-683cf03e5551")
-		)
-		(pin "5"
-			(uuid "3a383caa-099a-41f3-93f6-87f2f7814835")
-		)
-		(pin "3"
-			(uuid "b23586f1-833e-45df-ae70-a428db8d9512")
-		)
-		(pin "6"
-			(uuid "6cb6c504-7587-4fc5-b345-13027fa5f0a8")
-		)
-		(pin "4"
-			(uuid "42f7b290-43c0-439a-9bea-5155c5482772")
-		)
-		(pin "7"
-			(uuid "404da0f2-d790-46e5-8e51-8032a1072ef0")
-		)
-		(pin "8"
-			(uuid "8b2bfb19-80b9-4ab9-b7d9-b2e12f35a3c9")
-		)
-		(pin "1"
-			(uuid "f9a394bd-0220-4ca2-84d2-05cba18a5049")
-		)
-		(instances
-			(project ""
-				(path "/9c57264a-0988-4c94-95c0-340e4ca73bd5/f2fdf4e4-4878-452d-8edd-af4cbe9f58a2"
-					(reference "C_array1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 181.61 17.78 0)
 		(unit 1)
@@ -17468,7 +17372,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 182.5752 21.59 0)
 			(effects
 				(font
@@ -17795,7 +17699,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 203.2 110.49 90)
+		(at 214.63 110.49 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17804,7 +17708,7 @@
 		(fields_autoplaced yes)
 		(uuid "f0e2708a-be28-4976-968b-8d5566acb80a")
 		(property "Reference" "#PWR0196"
-			(at 209.55 110.49 0)
+			(at 220.98 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17813,7 +17717,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 207.01 110.4899 90)
+			(at 218.44 110.4899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17822,7 +17726,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 203.2 110.49 0)
+			(at 214.63 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17831,7 +17735,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 110.49 0)
+			(at 214.63 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17840,7 +17744,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 203.2 110.49 0)
+			(at 214.63 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17956,6 +17860,75 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 190.5 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f5ca15de-37f1-420b-bf1f-3dc46c2d93fc")
+		(property "Reference" "C94"
+			(at 190.5 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10p"
+			(at 190.5 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 191.4652 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 190.5 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 190.5 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3b4f1159-d45f-4299-9f56-1cfde2125daf")
+		)
+		(pin "2"
+			(uuid "3b2be4d0-9fcf-424c-bc73-7484e2356558")
+		)
+		(instances
+			(project "pcb_control_unit_ethernet"
+				(path "/9c57264a-0988-4c94-95c0-340e4ca73bd5/f2fdf4e4-4878-452d-8edd-af4cbe9f58a2"
+					(reference "C94")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 166.37 17.78 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -17981,7 +17954,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 167.3352 21.59 0)
 			(effects
 				(font
@@ -18056,7 +18029,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 181.3052 34.29 0)
 			(effects
 				(font
@@ -18093,6 +18066,75 @@
 			(project "pcb_control_unit_ethernet"
 				(path "/9c57264a-0988-4c94-95c0-340e4ca73bd5/f2fdf4e4-4878-452d-8edd-af4cbe9f58a2"
 					(reference "C87")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 198.12 52.07 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fdf266c9-9cd5-4f9f-a4f2-5261b662da04")
+		(property "Reference" "C90"
+			(at 198.12 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10p"
+			(at 198.12 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 199.0852 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 198.12 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 198.12 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a2fd379c-5c7f-410f-84ef-db9a2710b94a")
+		)
+		(pin "2"
+			(uuid "53f27db6-e5ba-47ff-852c-7faadee21442")
+		)
+		(instances
+			(project ""
+				(path "/9c57264a-0988-4c94-95c0-340e4ca73bd5/f2fdf4e4-4878-452d-8edd-af4cbe9f58a2"
+					(reference "C90")
 					(unit 1)
 				)
 			)
