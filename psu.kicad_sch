@@ -5407,7 +5407,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 227.0252 40.64 0)
 			(effects
 				(font
@@ -5632,7 +5632,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2010_5025Metric"
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
 			(at 215.392 31.75 90)
 			(effects
 				(font
@@ -5701,7 +5701,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2010_5025Metric"
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
 			(at 205.232 31.75 90)
 			(effects
 				(font
@@ -6533,7 +6533,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2010_5025Metric"
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
 			(at 210.312 31.75 90)
 			(effects
 				(font
